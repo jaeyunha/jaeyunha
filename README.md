@@ -7,7 +7,7 @@
 
 *building agents that live inside your browser,*
 
-*for Ever*
+*at namuh*
 
 ₊✩‧₊˚⚡˚₊✩‧₊
 
@@ -33,7 +33,7 @@
 
 ### ˚₊‧ currently... ‧₊˚
 
-`building` ~ [foreverbrowsing.com](https://foreverbrowsing.com) — a browser agent that lives natively in your browser
+`building` ~ [namuhbrowser.com](https://namuhbrowser.com) — Namuh Browser, an AI-native browser
 
 `thinking` ~ agents ✦ autonomy ✦ the future of computing
 
@@ -80,38 +80,23 @@
 
 ### ˚₊‧ main project ‧₊˚
 
+**[namuhbrowser.com](https://namuhbrowser.com)** — Namuh Browser, an AI-native browser with agents built in
+
 **[namuh.co](https://namuh.co)** — the company
 
-**[foreverbrowsing.com](https://foreverbrowsing.com)** — a browser agent that lives natively inside your browser
-
 </td>
 </tr>
 </table>
 
 &nbsp;
 
-<table align="center">
-<tr>
-<td align="left" width="500">
+<div align="center">
 
-### ˚₊‧ recently shipped ‧₊˚
+### ˚₊‧ 2026 wrapped ‧₊˚
 
-**[ralph-to-ralph](https://github.com/namuh-eng/ralph-to-ralph)** &nbsp; ![Shell](https://img.shields.io/badge/Shell-4F8EF7?style=flat-square&logoColor=white) ![stars](https://img.shields.io/github/stars/namuh-eng/ralph-to-ralph?style=flat-square&color=4F8EF7&label=★)
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=jaeyunha&theme=0)](https://git-wrapped.com/profiles/jaeyunha)
 
-Autonomous product cloning loop — give it any URL, it inspects, builds, tests, and deploys a working clone
-
-</td>
-<td align="left" width="500">
-
-&nbsp;
-
-**[ralph-to-ralph-resend-demo](https://github.com/namuh-eng/ralph-to-ralph-resend-demo)** &nbsp; ![TypeScript](https://img.shields.io/badge/TypeScript-4F8EF7?style=flat-square&logoColor=white) ![stars](https://img.shields.io/github/stars/namuh-eng/ralph-to-ralph-resend-demo?style=flat-square&color=4F8EF7&label=★)
-
-Demo built with ralph-to-ralph
-
-</td>
-</tr>
-</table>
+</div>
 
 &nbsp;
 
