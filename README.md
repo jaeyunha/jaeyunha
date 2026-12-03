@@ -1,5 +1,4 @@
 <div align="center">
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=jaeyunha&theme=0)](https://git-wrapped.com/profiles/jaeyunha)
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=400&size=40&duration=4000&pause=9999999&color=4F8EF7&center=true&vCenter=true&width=300&height=60&lines=jaeyun+ha" alt="jaeyun ha" />
 
 <br/>
