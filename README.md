@@ -94,7 +94,7 @@
 
 ### ˚₊‧ 2026 wrapped ‧₊˚
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=jaeyunha&theme=0)](https://git-wrapped.com/profiles/jaeyunha)
+[![My 2026 GitHub Wrapped](./assets/wrapped-card.png)](https://git-wrapped.com/profiles/jaeyunha)
 
 </div>
 

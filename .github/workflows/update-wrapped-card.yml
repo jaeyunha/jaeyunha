@@ -1,0 +1,37 @@
+name: Update GitHub Wrapped Card
+
+on:
+  schedule:
+    # Daily at 06:17 UTC
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-wrapped-card
+  cancel-in-progress: false
+
+jobs:
+  update-wrapped-card:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Refresh wrapped card PNG
+        run: ./scripts/update-wrapped-card.sh
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- assets/wrapped-card.png && [ -z "$(git ls-files --others --exclude-standard -- assets/wrapped-card.png)" ]; then
+            echo "No changes to assets/wrapped-card.png; skipping commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/wrapped-card.png
+          git commit -m "chore: refresh 2026 GitHub Wrapped card"
+          git push
